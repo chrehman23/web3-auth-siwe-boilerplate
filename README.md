@@ -40,6 +40,6 @@ The fastest way to run this project is using Docker.
 ### Run the App
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git)
-   cd YOUR_REPO_NAME
+   git clone https://github.com/chrehman23/web3-auth-siwe-boilerplate
+   cd web3-auth-siwe-boilerplate
    docker-compose up --build
